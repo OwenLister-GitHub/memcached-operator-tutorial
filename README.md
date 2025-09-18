@@ -1,8 +1,8 @@
 # memcached-operator-tutorial
-// TODO(user): Add simple overview of use/purpose
+Memcached operator tutorial from https://sdk.operatorframework.io/docs/building-operators/golang/tutorial/ for learning purposes.
 
 ## Description
-// TODO(user): An in-depth paragraph about your project and overview of use
+Just a tutorial for learning and testing
 
 ## Getting Started
 
